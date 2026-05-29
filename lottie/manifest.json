@@ -1,0 +1,227 @@
+[
+  {
+    "emoji": "image 3010.png",
+    "lottie": "cute.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "Cute!",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "emoji": "image 3011.png",
+    "lottie": "love-this.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "Love this!",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "emoji": "image 3012.png",
+    "lottie": "looking-nice.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "Looking nice!",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "emoji": "image 3013.png",
+    "lottie": "smooth.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "Smooth!",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "emoji": "image 3014.png",
+    "lottie": "main-character-energy.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "Main character energy",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "emoji": "image 3015.png",
+    "lottie": "obsessed.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "Obsessed",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "emoji": "image 3016.png",
+    "lottie": "total-slayy.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "Total slayy",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "emoji": "image 3019.png",
+    "lottie": "omg-cute.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "OMG cute",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "emoji": "image 3020.png",
+    "lottie": "mmm-not-bad.json",
+    "canvas": [
+      810,
+      1080
+    ],
+    "particles": 48,
+    "duration_s": 4.5,
+    "label": "Mmm, not bad",
+    "size_distribution": [
+      {
+        "size_px": 63,
+        "count": 20
+      },
+      {
+        "size_px": 84,
+        "count": 16
+      },
+      {
+        "size_px": 100,
+        "count": 12
+      }
+    ]
+  }
+]
